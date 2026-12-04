@@ -1,4 +1,4 @@
-# Guidelines (v0.1)
+# Guidelines (v0.2)
 
 
 1. AI
