@@ -1,7 +1,4 @@
-# Guidelines
-### v0.1
-
----
+# Guidelines (v0.1)
 
 1. limit the use of ai
 2. pls pull request and wait for confirmation from repo owner
@@ -16,8 +13,6 @@
 
 
 ## AI
-
----
 
 This project is driven by human passion, commitment, and love. And so, we would like to limit the usage of AI throughout the entirety of this project. AI is a wonderful tool, but it definitely cannot replace a human. 
 
