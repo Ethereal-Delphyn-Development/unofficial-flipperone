@@ -4,7 +4,7 @@ Welcome to the community unofficial Flipper One software development project! He
 
 We call ourselves Ethereal Dolphyn Development.
 
-**[DISCLAIMER]: We are in NO way affiliated with Flipper Devices! This is fully community-driven!!!***
+**[DISCLAIMER]: We are in NO way affiliated with Flipper Devices! This is fully community-driven!!!**
 
 
 ## Our Projects
