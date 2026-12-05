@@ -1,4 +1,4 @@
-# Guidelines (v0.3)
+# Guidelines
 
 
 Before contributing to this project, be sure to take a look at the following guidelines. They help improve and structure our project neatly.
