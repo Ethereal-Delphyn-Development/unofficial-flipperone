@@ -1,10 +1,10 @@
 # unofficial-flipperone
 
-Welcome to the community unofficial Flipper One software development project! Here, we develop custom software for the Flipper One! 
+Welcome to the community unofficial Flipper One software development project! Here, we develop custom software for the Flipper One.
 
 We call ourselves Ethereal Dolphyn Development.
 
-**[DISCLAIMER]: We are in NO way affiliated with Flipper Devices! This is fully community-driven!!!**
+**[DISCLAIMER]: We are in NO way affiliated with Flipper Devices! This is fully community-driven.**
 
 
 ## Our Projects
@@ -12,7 +12,7 @@ We call ourselves Ethereal Dolphyn Development.
 As of now, our first project is not finished yet. It is still in the works.
 However, we could tell you more about what we are doing.
 
-Our biggest project is to make an LLM that can fit into 4GB of memory for the Flipper One. All locally run. Our LLM will be capable of writing configs on the go, accessing tools, and much, much more!
+Our biggest project is to make an LLM that can fit into 4GB of memory for the Flipper One. All locally run. Our LLM will be capable of writing configs on the go, accessing tools, and much, much more.
 
 We also plan to develop higher models for 8GB and 16GB memory configurations. Although 4GB is our main priority.
 
