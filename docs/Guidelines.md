@@ -201,7 +201,7 @@ Here are some rules of thumb:
 - Do not leave code that is commented out and not needed;
 - Indent and use spaces properly — do not clutter everything into one place.
 
-If you would like to learn how proper formatting is done in C, I **strongly** recommend you check out (this website)[https://users.ece.cmu.edu/~eno/coding/CCodingStandard.html].
+If you would like to learn how proper formatting is done in C, I **strongly** recommend you check out [this website](https://users.ece.cmu.edu/~eno/coding/CCodingStandard.html).
 
 
 ### Error Handling
@@ -211,7 +211,7 @@ A stable and safe program is one that handles errors and illegal memory access g
 Generally, it is recommended to always handle errors here and there. **Never** cut corners whenever it comes to errors! 
 Always return errors safely, and handle pointers carefully. Do not leave dangling `NULL` pointers. Avoid buffer overflows and illegal memory access as well.
 
-(Short guide to error handling in C)[https://www.geeksforgeeks.org/c/error-handling-in-c/].
+[Short guide to error handling in C](https://www.geeksforgeeks.org/c/error-handling-in-c/).
 
 
 ---
